@@ -35,7 +35,6 @@ coverage
 # .env.*.local
 
 # Editor directories and files
-.vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
@@ -44,3 +43,4 @@ coverage
 *.njsproj
 *.sln
 *.sw?
+config.bat
